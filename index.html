@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loja de Acai | Sustainable High-Performance Living</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* Brand Color Palette */
+        :root {
+            --primary-burgundy: #5A1827;
+            --secondary-pink: #FFE5EC;
+            --accent-green: #93C572;
+            --accent-orange: #FF8C00;
+            --accent-brown: #C19A6B;
+            --bg-white: #FFFFFF;
+            
+            --font-heading: 'Nunito', sans-serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--secondary-pink);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3 {
+            font-family: var(--font-heading);
+            color: var(--primary-burgundy);
+        }
+
+        /* --- NAVIGATION --- */
+        header {
+            background-color: var(--bg-white);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(90, 24, 39, 0.05);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo { font-size: 1.8rem; font-weight: 900; color: var(--primary-burgundy); text-decoration: none; }
+        
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover { color: var(--accent-orange); }
+
+        .btn {
+            padding: 10px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: var(--font-heading);
+            display: inline-block;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn-primary {
+            background-color: var(--primary-burgundy);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(90, 24, 39, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: var(--accent-green);
+            color: white;
+            margin-left: 10px;
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5rem 5%;
+            background: linear-gradient(135deg, var(--secondary-pink) 0%, #FFF 100%);
+        }
+
+        .hero-content { flex: 1; max-width: 600px; }
+        .hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; line-height: 1.1; }
+        .hero-content p { font-size: 1.2rem; margin-bottom: 2rem; color: #555; }
+        
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+        .placeholder-bowl {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, var(--primary-burgundy) 0%, #300c14 100%);
+            border-radius: 50%;
+            border: 15px solid var(--accent-green);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            text-align: center;
+        }
+
+        /* --- USP SECTION --- */
+        .usp {
+            padding: 4rem 5%;
+            background-color: var(--bg-white);
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .usp-card {
+            padding: 2rem;
+            border-radius: 20px;
+            background: var(--secondary-pink);
+            transition: transform 0.3s;
+        }
+        .usp-card:hover { transform: translateY(-10px); }
+        .usp-card h3 { font-size: 1.5rem; margin-bottom: 1rem; }
+        .icon { font-size: 2.5rem; margin-bottom: 1rem; }
+
+        /* --- QUICK MENU SCROLL --- */
+        .menu-section { padding: 4rem 5%; }
+        .menu-section h2 { text-align: center; font-size: 2.5rem; margin-bottom: 2rem; }
+        
+        .horizontal-scroll {
+            display: flex;
+            overflow-x: auto;
+            gap: 1.5rem;
+            padding-bottom: 1rem;
+        }
+        .horizontal-scroll::-webkit-scrollbar { height: 8px; }
+        .horizontal-scroll::-webkit-scrollbar-thumb { background: var(--accent-brown); border-radius: 10px; }
+
+        .menu-item {
+            min-width: 300px;
+            background: var(--bg-white);
+            border-radius: 20px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+        .tag {
+            background: var(--accent-orange);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">Loja de Acai.</a>
+        <nav>
+            <a href="#menu">Functional Menu</a>
+            <a href="#subscribe">Daily Health</a>
+            <a href="#story">Our Story</a>
+            <a href="#profile">Dashboard</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Sustainable <br>High-Performance Living.</h1>
+            <p>Bio-optimized supermeals that feel like a reward, not a struggle. Track macros, customize textures, and fuel your daily goals.</p>
+            <a href="#build" class="btn btn-primary">Build Your Bowl</a>
+            <a href="#plans" class="btn btn-secondary">Explore Meal Plans</a>
+        </div>
+        <div class="hero-image">
+            <div class="placeholder-bowl">Dual-Texture <br> Acai Bowl Image</div>
+        </div>
+    </section>
+
+    <section class="usp">
+        <div class="usp-card">
+            <div class="icon">⚖️</div>
+            <h3>100% Transparent</h3>
+            <p>'Gram-to-Calorie' custom macros designed for your exact dietary needs.</p>
+        </div>
+        <div class="usp-card">
+            <div class="icon">🥥</div>
+            <h3>Dual-Texture Bases</h3>
+            <p>Experience the perfect contrast with Acai & Native Mulberry local fusions.</p>
+        </div>
+        <div class="usp-card">
+            <div class="icon">🔄</div>
+            <h3>Daily Ecosystem</h3>
+            <p>Subscribe to a seamless weekly health routine managed by our nutrition experts.</p>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <h2>Functional Best-Sellers</h2>
+        <div class="horizontal-scroll">
+            <div class="menu-item">
+                <div class="tag" style="background: var(--primary-burgundy);">Muscle Recovery</div>
+                <h3>The Post-Workout Pro</h3>
+                <p>Thick Acai base, Whey Protein isolate, Almond butter, Cacao nibs.</p>
+                <p><strong>450 Kcal | 30g Protein</strong></p>
+            </div>
+            <div class="menu-item">
+                <div class="tag" style="background: var(--secondary-pink); color: var(--primary-burgundy);">Glowing Skin</div>
+                <h3>Collagen Berry Boost</h3>
+                <p>Mulberry & Acai swirl, Marine Collagen, Chia seeds, Goji berries.</p>
+                <p><strong>320 Kcal | 12g Protein</strong></p>
+            </div>
+            <div class="menu-item">
+                <div class="tag" style="background: var(--accent-green);">Gut Health</div>
+                <h3>Fiber Flow</h3>
+                <p>Slow-melting Acai, Kefir drizzle, Flaxseeds, Fresh Kiwi.</p>
+                <p><strong>280 Kcal | 8g Protein</strong></p>
+            </div>
+            <div class="menu-item">
+                <div class="tag" style="background: var(--accent-brown);">Low-Carb Energy</div>
+                <h3>Keto Crunch</h3>
+                <p>Unsweetened Acai base, Macadamia nuts, Coconut flakes, MCT Oil.</p>
+                <p><strong>410 Kcal | 15g Protein</strong></p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
